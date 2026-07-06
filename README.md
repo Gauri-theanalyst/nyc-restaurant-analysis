@@ -38,7 +38,7 @@ This project analyses 278,382 real inspection records from NYC's Department of H
 ## Analysis
 
 ### Finding 1 - Borough Scores
-Manhattan appears to have the most violations in raw numbers — but it also has the most restaurants (10,850). When normalised per restaurant, Queens is actually the most dangerous borough (6.27 critical violations per restaurant) while Manhattan is the safest (5.21).
+Manhattan appears to have the most violations in raw numbers but it also has the most restaurants (10,850). When normalised per restaurant, Queens is actually the most dangerous borough (6.27 critical violations per restaurant) while Manhattan is the safest (5.21).
 
 **Lesson:** Raw counts without normalisation tell the wrong story. Always account for sample size.
 
